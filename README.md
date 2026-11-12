@@ -282,7 +282,7 @@ Make sure you have the following:
 Replace the placeholder below with your actual GitHub repository URL.
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <https://github.com/Darsha0018/novacore-multimodal-rag>
 ```
 
 Navigate into the project directory:
